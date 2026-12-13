@@ -510,6 +510,202 @@ section {
 
 
 
+/* =========================================
+   FORDELE – SEKTION
+   ========================================= */
+
+/* Jeg bruger CSS Grid til at placere mine tre
+   informationskort på én vandret række. */
+
+.benefits {
+    width: 100%;
+    padding: 2rem var(--page-margin);
+}
+
+/* Jeg fordeler kortene med lige meget plads
+   imellem dem og giver dem samme bredde. */
+
+.benefits__container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   FORDELE – KORT
+   ========================================= */
+
+/* Jeg bruger beige som baggrundsfarve og
+   afrunder hjørnerne for et blødt udtryk. */
+
+.benefits__card {
+    background-color: var(--color-beige);
+    border-radius: var(--border-radius);
+
+    padding: 1.75rem 1.875rem;
+}
+
+/* Jeg giver overskriften afstand til brødteksten. */
+
+.benefits__card h3 {
+    margin-bottom: 0.875rem;
+}
+
+/* Jeg sørger for, at teksten ikke får
+   unødvendig afstand under sig. */
+
+.benefits__card p {
+    margin-bottom: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   OM KLINIKKEN – SEKTION
+   ========================================= */
+
+/* Jeg bruger warm beige som baggrund på hele
+   sektionen for at skabe en rolig overgang
+   mellem hjemmesidens øvrige sektioner. */
+
+.about {
+    background-color: var(--color-warm-cream);
+    padding: 3.75rem 0;
+}
+
+/* Jeg bruger en fælles container, så indholdet
+   følger hjemmesidens generelle sidemargener. */
+
+.about__container {
+    width: 100%;
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: 0 var(--page-margin);
+}
+
+
+/* =========================================
+   OM KLINIKKEN – INTRODUKTION
+   ========================================= */
+
+/* Jeg placerer introduktionen øverst og lader
+   teksten fylde den tilgængelige bredde. */
+
+.about__intro {
+    margin-bottom: 2.25rem;
+}
+
+/* Jeg giver den dekorative undertitel lidt
+   afstand til overskriften. */
+
+.about__subtitle {
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg giver overskriften afstand til brødteksten. */
+
+.about__intro h2 {
+    margin-bottom: 1rem;
+}
+
+/* Jeg skaber luft mellem introduktionens afsnit. */
+
+.about__intro p:not(.about__subtitle) {
+    margin-bottom: 1.25rem;
+}
+
+
+/* =========================================
+   OM KLINIKKEN – LÆGEPROFIL
+   ========================================= */
+
+/* Jeg bruger grid til at placere billedet
+   og lægens information ved siden af hinanden. */
+
+.about__doctor {
+    display: grid;
+    grid-template-columns: 16.5rem 1fr;
+    gap: 2.875rem;
+    align-items: start;
+}
+
+
+/* =========================================
+   OM KLINIKKEN – LÆGENS BILLEDE
+   ========================================= */
+
+/* Jeg sørger for, at billedet fylder sin kolonne
+   og beholder en passende højde. */
+
+.about__doctor-image img {
+    display: block;
+    width: 100%;
+    height: 21.875rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   OM KLINIKKEN – LÆGENS INFORMATION
+   ========================================= */
+
+/* Jeg placerer lægens information i en samlet
+   tekstkolonne ved siden af billedet. */
+
+.about__doctor-content h2 {
+    margin-bottom: 0.75rem;
+}
+
+.about__doctor-title {
+    font-style: italic;
+    margin-bottom: 0.75rem;
+}
+
+/* Jeg skaber ensartet afstand mellem afsnittene. */
+
+.about__doctor-content p:not(.about__subtitle) {
+    margin-bottom: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -664,6 +860,101 @@ section {
         font-size: 0.875rem;
         white-space: nowrap;
     }
+
+
+    /* =====================================
+          kort sektion index
+      ===================================== */
+
+    /* Jeg placerer kortene under hinanden
+       på mobil i stedet for ved siden af hinanden. */
+
+    .benefits {
+        padding: 1.5rem var(--page-margin);
+    }
+
+    .benefits__container {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    /* Jeg tilpasser kortenes indvendige afstand
+       til den mindre skærmstørrelse. */
+
+    .benefits__card {
+        padding: 1.5rem;
+    }
+
+
+
+
+    /* =========================================
+   OM KLINIKKEN – MOBIL index
+   ========================================= */
+
+    /* Jeg reducerer afstanden omkring sektionen
+       på mobil, så indholdet udnytter skærmen. */
+
+    .about {
+        padding: 2rem 0;
+    }
+
+    /* Jeg tilpasser introduktionens afstande
+       til den mindre skærmstørrelse. */
+
+    .about__intro {
+        margin-bottom: 1.5rem;
+    }
+
+    .about__subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .about__intro h2 {
+        margin-bottom: 0.75rem;
+    }
+
+    .about__intro p:not(.about__subtitle) {
+        margin-bottom: 1rem;
+    }
+
+
+    /* Jeg ændrer lægeprofilen til én kolonne,
+       så billedet kommer over lægens information. */
+
+    .about__doctor {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    /* Jeg lader billedet fylde hele bredden
+       og tilpasser højden til mobilvisningen. */
+
+    .about__doctor-image img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1.25;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* Jeg reducerer afstandene omkring
+       lægens overskrifter på mobil. */
+
+    .about__doctor-content h2 {
+        margin-bottom: 0.5rem;
+    }
+
+    .about__doctor-title {
+        margin-bottom: 0.5rem;
+    }
+
+    .about__doctor-content p:not(.about__subtitle) {
+        margin-bottom: 0.75rem;
+    }
+
+
+
 
 }
 
