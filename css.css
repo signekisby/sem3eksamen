@@ -1,0 +1,669 @@
+
+/* =========================================
+   01. GOOGLE FONTS
+   ========================================= */
+
+/* Jeg bruger Playfair Display til overskrifter,
+   Manrope til brødtekst og knapper samt
+   Merienda til den dekorative guldtekst. */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Merienda:wght@400&family=Playfair+Display:wght@500&display=swap');
+
+
+/* =========================================
+   02. CSS VARIABLES – FARVEPALETTE
+   ========================================= */
+
+/* Jeg samler alle mine farver her, så jeg nemt
+   kan genbruge og ændre dem på hele hjemmesiden. */
+
+:root {
+
+    /* Primære lyse farver */
+    --color-vanilla: #FFFCF6;
+    --color-warm-cream: #F5EDE1;
+    --color-beige: #E9DCC9;
+    --color-sand: #D8C3A6;
+
+    /* Gyldne og varme nuancer */
+    --color-muted-gold: #B9A087;
+    --color-antique-gold: #C3A16F;
+    --color-deep-antique-gold: #6B501F;
+
+    /* Mørke farver */
+    --color-warm-taupe: #92775F;
+    --color-dark-brown: #46362B;
+
+
+    /* Jeg bruger vanilla som sidens primære baggrund,
+       og dark brown til den almindelige tekst. */
+
+    --color-background: var(--color-vanilla);
+    --color-text: var(--color-dark-brown);
+    --color-heading: var(--color-dark-brown);
+    --color-accent: var(--color-deep-antique-gold);
+
+
+    /* =====================================
+       03. TYPOGRAFI – SKRIFTTYPER
+       ===================================== */
+
+    /* Jeg gemmer skrifttyperne som variabler,
+       så de er nemme at genbruge. */
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Manrope', sans-serif;
+    --font-decorative: 'Merienda', cursive;
+
+
+    /* =====================================
+   04. LAYOUT – AFSTANDE
+   ===================================== */
+
+    /* Jeg bruger faste afstande mellem sektionerne
+       og til sidemargener, så layoutet bliver ensartet. */
+
+    --page-margin: 3.75rem;      /* 60px */
+    --section-spacing: 5.625rem; /* 90px */
+
+
+    /* =====================================
+       05. BOKSE OG KNAPPER
+       ===================================== */
+
+    /* Jeg bruger samme afrunding på kort og knapper,
+       så hjemmesidens design får et ensartet udtryk. */
+
+    --border-radius: 1.5625rem; /* 25px */
+
+    /* Jeg bruger ingen synlige kanter på mine kort
+       eller knapper, medmindre et element kræver det. */
+
+    --border-width: 0;
+}
+
+
+/* =========================================
+   06. GENEREL STYLING – RESET
+   ========================================= */
+
+/* Jeg nulstiller standardmargener og padding,
+   så browserens standardindstillinger ikke
+   påvirker mit layout. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Jeg sørger for, at hele hjemmesiden bruger
+   min valgte baggrundsfarve og brødtekstfarve. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   07. TYPOGRAFI – OVERSKRIFTER
+   ========================================= */
+
+/* Jeg bruger Playfair Display til alle overskrifter,
+   da den giver hjemmesiden et elegant og eksklusivt udtryk. */
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--color-heading);
+    line-height: 1.2;
+}
+
+/* H1 – sidens primære overskrift */
+
+h1 {
+    font-size: 3rem; /* 48px */
+}
+
+/* H2 – overskrifter til de enkelte sektioner */
+
+h2 {
+    font-size: 2rem; /* 32px */
+}
+
+/* H3 – mindre overskrifter og underoverskrifter */
+
+h3 {
+    font-size: 1.5rem; /* 24px */
+}
+
+
+/* =========================================
+   08. TYPOGRAFI – BRØDTEKST
+   ========================================= */
+
+/* Jeg bruger Manrope til almindelig tekst,
+   da den er let at læse og passer til designet. */
+
+p {
+    font-family: var(--font-body);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   09. TYPOGRAFI – DEKORATIV GULDTEKST
+   ========================================= */
+
+/* Jeg bruger Merienda til mindre dekorative tekster,
+   hvor jeg gerne vil fremhæve detaljer på siden. */
+
+.decorative-text {
+    font-family: var(--font-decorative);
+    font-size: 0.75rem; /* 12px */
+    font-weight: 400;
+    color: var(--color-deep-antique-gold);
+}
+
+
+/* =========================================
+   10. LINKS
+   ========================================= */
+
+/* Jeg fjerner standardunderstregningen fra links,
+   så de passer bedre til hjemmesidens visuelle stil. */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   CTA – KNAPPER
+   ========================================= */
+
+/* Jeg holder knapperne kompakte, så de ikke
+   tager for meget opmærksomhed fra hero-sektionen. */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+
+    padding: 0.9375rem 1.75rem;
+    border-radius: 6.25rem;
+
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Primær CTA – mørk brun baggrund */
+
+.button--primary {
+    background-color: var(--color-dark-brown);
+    color: var(--color-vanilla);
+    border: 0.125rem solid var(--color-dark-brown);
+}
+
+/* Sekundær CTA – gennemsigtig baggrund */
+
+.button--secondary {
+    background-color: transparent;
+    color: var(--color-dark-brown);
+    border: 0.125rem solid var(--color-dark-brown);
+}
+
+/* Hover-effekter */
+
+.button--primary:hover {
+    background-color: var(--color-warm-taupe);
+    border-color: var(--color-warm-taupe);
+}
+
+.button--secondary:hover {
+    background-color: var(--color-dark-brown);
+    color: var(--color-vanilla);
+}
+
+
+/* =========================================
+   CTA – AFSTAND
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere knapperne
+   ved siden af hinanden med ensartet afstand. */
+
+.hero__buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+
+/* =========================================
+   12. BOKSE OG KORT
+   ========================================= */
+
+/* Jeg bruger en afrunding på 1.5625rem på mine kort,
+   så de får et blødt og ensartet udtryk. */
+
+.card {
+    border-radius: var(--border-radius);
+    border: none;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   13. LAYOUT – GENERELLE SEKTIONER
+   ========================================= */
+
+/* Jeg bruger disse indstillinger til at holde
+   en ensartet afstand mellem mine sektioner. */
+
+section {
+    margin-bottom: var(--section-spacing);
+}
+
+/* Jeg bruger en fælles container til indholdet,
+   så teksten og elementerne flugter på tværs af siden. */
+
+.container {
+    width: 100%;
+    max-width: 90rem; /* 1440px */
+    margin: 0 auto;
+    padding-left: var(--page-margin);
+    padding-right: var(--page-margin);
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere logo,
+   navigation og book-knap på samme linje. */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 1rem 1.5rem;
+
+    background-color: var(--color-vanilla);
+
+    /* Jeg tilføjer en tynd guldkant nederst
+       for at adskille navigationen fra indholdet. */
+
+    border-bottom: 1px solid var(--color-muted-gold);
+}
+
+
+/* =========================================
+   LOGO
+   ========================================= */
+
+/* Jeg begrænser logoets bredde, så det
+   får en passende størrelse i navigationen. */
+
+.navbar__logo img {
+    display: block;
+    width: 3.125rem;
+    height: auto;
+}
+
+
+/* =========================================
+   NAVIGATIONSLINKS
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere linksene
+   ved siden af hinanden med ensartet afstand. */
+
+.navbar__nav {
+    display: flex;
+    align-items: center;
+    gap: 3.5rem;
+    margin-left: auto;
+    margin-right: 3.5rem;
+}
+
+/* Jeg styler linksene med Manrope,
+   så de passer til resten af hjemmesiden. */
+
+.navbar__nav a {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-dark-brown);
+
+    transition: color 0.3s ease;
+}
+
+/* Jeg ændrer linkfarven ved hover,
+   så navigationen føles interaktiv. */
+
+.navbar__nav a:hover {
+    color: var(--color-muted-gold);
+}
+
+
+/* =========================================
+   BOOK-KNAP
+   ========================================= */
+
+/* Jeg tilpasser den eksisterende primære knap
+   til navbarens mindre format. */
+
+.navbar__button {
+    padding: 1rem 1.875rem;
+    flex-shrink: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   HERO-SEKTION
+   ========================================= */
+
+/* Jeg bruger position relative, så jeg kan
+   placere baggrundsbilledet og knapperne
+   i forhold til hero-sektionen. */
+
+.hero {
+    position: relative;
+    min-height: 43.75rem;
+    display: flex;
+    align-items: center;
+    padding: 0 4.2%;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BAGGRUNDSBILLEDE
+   ========================================= */
+
+/* Jeg placerer billedet som baggrund i hele
+   hero-sektionen, så det fylder hele området. */
+
+.hero__picture {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   TEKSTINDHOLD
+   ========================================= */
+
+/* Jeg placerer tekstindholdet oven på billedet
+   og begrænser bredden, så teksten ikke bliver
+   for lang og svær at læse. */
+
+.hero__content {
+    position: relative;
+    z-index: 1;
+    max-width: 34.375rem;
+}
+
+
+/* Jeg bruger Merienda til den lille tekst
+   over hovedoverskriften. Den får en dekorativ
+   skrifttype og fremhæves med mørk guld. */
+
+.hero__subtitle {
+    font-family: var(--font-decorative);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--color-deep-antique-gold);
+    margin-bottom: 1.25rem;
+}
+
+
+/* Jeg skaber afstand mellem overskriften
+   og den efterfølgende beskrivelse. */
+
+.hero__title {
+    margin-bottom: 1.25rem;
+}
+
+
+/* Jeg begrænser beskrivelsens bredde,
+   så tekstlinjerne får en passende længde. */
+
+.hero__description {
+    max-width: 33.125rem;
+}
+
+
+/* =========================================
+   CTA – KNAPPER
+   ========================================= */
+
+/* Jeg placerer knapperne nederst i hero-sektionen
+   og giver dem afstand, så de står tydeligt frem. */
+
+.hero__buttons {
+    position: absolute;
+    z-index: 2;
+    left: 4.2%;
+    bottom: 17%;
+    display: flex;
+    gap: 2.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   14. RESPONSIVE DESIGN – MOBIL
+   ========================================= */
+
+/* Jeg tilpasser layout, typografi og afstande
+   til mindre skærme, så hjemmesiden fungerer
+   optimalt på mobil. */
+
+@media (max-width: 48rem) {
+
+    /* =====================================
+       GENERELLE INDSTILLINGER
+       ===================================== */
+
+    /* Jeg reducerer sidemargenerne på mobil,
+       så indholdet får mere plads. */
+
+    :root {
+        --page-margin: 1.5rem;
+        --section-spacing: 4.375rem;
+    }
+
+    /* Jeg tilpasser grundstørrelsen på teksten. */
+
+    body {
+        font-size: 1rem;
+    }
+
+
+    /* =====================================
+       TYPOGRAFI
+       ===================================== */
+
+    /* Jeg justerer overskrifternes størrelser
+       efter designmanualens mobilmål. */
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.375rem;
+    }
+
+    /* Jeg gør brødteksten lidt større på mobil,
+       så den er behagelig at læse. */
+
+    p {
+        font-size: 1rem;
+    }
+
+    /* Jeg tilpasser den dekorative tekst til mobil. */
+
+    .decorative-text,
+    .hero__subtitle {
+        font-size: 0.875rem;
+    }
+
+
+    /* =====================================
+       HERO-SEKTION
+       ===================================== */
+
+    /* Jeg ændrer hero-sektionen til et lodret layout,
+       så teksten vises over billedet på mobil. */
+
+    .hero {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+    }
+
+    /* Jeg placerer hero-teksten øverst og
+       tilpasser afstanden omkring indholdet. */
+
+    .hero__content {
+        order: 1;
+        max-width: 100%;
+        padding: 2rem 1.5rem 1.5rem;
+    }
+
+    /* Jeg skaber afstand mellem undertitlen,
+       hovedoverskriften og beskrivelsen. */
+
+    .hero__subtitle,
+    .hero__title {
+        margin-bottom: 1rem;
+    }
+
+    /* Beskrivelsen får lov til at fylde hele bredden
+       på mobil. */
+
+    .hero__description {
+        max-width: 100%;
+    }
+
+    /* Jeg placerer mobilbilledet under teksten
+       og tilpasser højden efter skærmstørrelsen. */
+
+    .hero__picture {
+        position: relative;
+        inset: auto;
+        order: 2;
+        display: block;
+        width: 100%;
+        height: clamp(26.25rem, 115vw, 35rem);
+    }
+
+    .hero__image {
+        object-position: center;
+    }
+
+
+    /* =====================================
+       CTA – KNAPPER
+       ===================================== */
+
+    /* Jeg placerer knapperne oven på hero-billedet
+       med afstand til siderne og bunden. */
+
+    .hero__buttons {
+        left: 1.5rem;
+        right: 1.5rem;
+        bottom: 1.5rem;
+        gap: 0.75rem;
+    }
+
+    /* Jeg tilpasser knappernes størrelse til mobil,
+       så de passer til skærmens bredde. */
+
+    .button {
+        flex: 1;
+        min-height: 3.625rem;
+        padding: 0.8125rem 1.375rem;
+        font-size: 0.875rem;
+        white-space: nowrap;
+    }
+
+}
+
