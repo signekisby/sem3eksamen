@@ -1244,6 +1244,139 @@ section {
 
 
 
+/* =========================================
+   BEHANDLINGER – OVERSIGT
+   ========================================= */
+
+/* Jeg bruger Merienda til den dekorative undertitel */
+
+.treatments-overview__subtitle {
+    font-family: var(--font-decorative);
+    font-size: .75rem;
+    font-weight: 400;
+    color: var(--color-deep-antique-gold);
+    margin-bottom: 1.5rem;
+}
+
+/* Jeg fordeler de fire kort jævnt på en række */
+
+.treatments-overview__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/* Jeg giver alle behandlingskort samme beige baggrund
+   og afrunding, så de får et ensartet udtryk */
+
+.treatment-card {
+    background-color: var(--color-beige);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+}
+
+/* Jeg skaber afstand mellem kortets overskrift og tekst */
+
+.treatment-card h3 {
+    margin-bottom: 1rem;
+}
+
+
+
+
+
+
+
+
+/* =========================================
+   BEHANDLINGER – FORKLARET
+   ========================================= */
+
+/* Jeg fjerner sidemargenerne fra hele sektionen,
+   så baggrundsfarverne kan gå helt ud til skærmens kanter */
+.treatments {
+    padding: 0;
+}
+
+/* Jeg lader tekstområdet fylde mest og billedet mindst */
+.treatment {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: stretch;
+    background-color: var(--color-warm-cream);
+}
+
+/* Jeg giver hver anden behandling vanilla som baggrund */
+.treatment:nth-child(even) {
+    background-color: var(--color-vanilla);
+}
+
+/* Jeg centrerer tekstindholdet lodret og giver det luft */
+.treatment__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3.75rem;
+    gap: 1rem;
+}
+
+/* Jeg sørger for, at billederne fylder deres område,
+   men stadig har afstand til skærmens yderkant */
+.treatment__image {
+    min-height: 28rem;
+    overflow: hidden;
+    margin-right: var(--page-margin);
+}
+
+/* Jeg tilpasser billederne, så de udfylder området */
+.treatment__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Jeg vender rækkefølgen, så billedet kommer til venstre */
+.treatment--reverse {
+    grid-template-columns: 1fr 3fr;
+}
+
+/* Jeg giver venstrestillede billeder afstand til venstre kant */
+.treatment--reverse .treatment__image {
+    margin-right: 0;
+    margin-left: var(--page-margin);
+}
+
+/* OVERSKRIFTER */
+.treatment__content h2 {
+    margin-bottom: -0.5rem;
+}
+
+.treatment__content h3 {
+    line-height: 1.3;
+}
+
+/* BRØDTEKST */
+.treatment__content p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* FORDELE */
+.treatment__content h4 {
+    margin-bottom: -0.75rem;
+}
+
+.treatment__content ul {
+    margin: 0;
+    padding-left: 1.5rem;
+    line-height: 1.6;
+}
+
+
+
+
 
 
 
@@ -2016,6 +2149,71 @@ section {
         white-space: nowrap;
     }
 
+
+
+
+
+
+
+    /* =========================================
+   MOBIL – BEHANDLINGSKORT
+   ========================================= */
+
+    /* Jeg reducerer afstanden omkring sektionen på mobil */
+
+    .treatments-overview {
+        padding: 3.125rem 0;
+    }
+
+    .treatments-overview__subtitle {
+        margin-bottom: 1.25rem;
+        font-size: .875rem;
+    }
+
+    /* Jeg ændrer grid fra fire kolonner til én,
+       så kortene bliver placeret under hinanden */
+
+    .treatments-overview__grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    /* Jeg tilpasser kortenes indvendige afstand */
+
+    .treatment-card {
+        padding: 1.5rem;
+    }
+
+
+
+    /* =========================================
+MOBIL – BEHANDLINGER FORKLARET
+========================================= */
+
+    /* Jeg fjerner sidemargenerne, så sektionerne fylder skærmen */
+    .treatments {
+        padding: 0;
+    }
+
+    /* Jeg placerer tekst og billede under hinanden */
+    .treatment,
+    .treatment--reverse {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Jeg placerer teksten først på mobil */
+    .treatment__content {
+        order: 1;
+        padding: 2rem 1.5rem;
+    }
+
+    /* Jeg placerer billedet efter teksten */
+    .treatment__image {
+        order: 2;
+        min-height: 20rem;
+        height: 20rem;
+    }
 
 
 
