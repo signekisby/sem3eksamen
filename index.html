@@ -8,10 +8,14 @@
 
     <title>Forside | Derma Laserklinik, om klinikken</title>
 
-    <link rel="stylesheet" href="style.css">
-    <!-- Jeg henter Font Awesome så jeg kan bruge sociale medier-ikoner -->
+
     <link rel="stylesheet"
           href="css.css">
+    <!-- Jeg indlæser Font Awesome, så jeg kan bruge ikoner på hjemmesiden -->
+    <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 </head>
 
 
@@ -251,6 +255,477 @@
 
 
 
+
+
+
+
+
+<!-- KONTAKTSEKTION -->
+<section class="contact" id="kontakt">
+
+    <div class="contact__container">
+
+        <!-- KONTAKTINFORMATION -->
+        <div class="contact__info">
+
+            <p class="contact__subtitle decorative-text">
+                Kontakt information
+            </p>
+
+            <h2>Kontakt os</h2>
+
+            <p class="contact__description">
+                Du er altid velkommen til at kontakte os,
+                hvis du har spørgsmål - vi glæder os til
+                at høre fra dig.
+            </p>
+
+            <!-- KONTAKTBILLEDE -->
+            <div class="contact__image">
+                <img
+                        src="faelles/kontaktbillede.png"
+                        alt="Indbydende og hyggelige omgivelser hos Derma Laserklinik"
+                >
+            </div>
+
+        </div>
+
+
+        <!-- KONTAKTFORMULAR -->
+        <div class="contact__form-wrapper">
+
+            <h2>Send en besked</h2>
+
+            <form class="contact__form"
+                  action="mailto:dermalaserklinikk@gmail.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <!-- NAVN -->
+                <div class="contact__field">
+                    <label for="contact-name" class="visually-hidden">
+                        Dit navn
+                    </label>
+
+                    <input
+                            type="text"
+                            id="contact-name"
+                            name="Navn"
+                            placeholder="Dit navn *"
+                            required
+                    >
+                </div>
+
+                <!-- E-MAIL -->
+                <div class="contact__field">
+                    <label for="contact-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+
+                    <input
+                            type="email"
+                            id="contact-email"
+                            name="E-mail"
+                            placeholder="Din e-mail *"
+                            required
+                    >
+                </div>
+
+                <!-- EMNE -->
+                <div class="contact__field contact__field--full">
+                    <label for="contact-subject" class="visually-hidden">
+                        Emne
+                    </label>
+
+                    <input
+                            type="text"
+                            id="contact-subject"
+                            name="Emne"
+                            placeholder="Emne *"
+                            required
+                    >
+                </div>
+
+                <!-- BESKED -->
+                <div class="contact__field contact__field--full">
+                    <label for="contact-message" class="visually-hidden">
+                        Din besked
+                    </label>
+
+                    <textarea
+                            id="contact-message"
+                            name="Besked"
+                            placeholder="Din besked *"
+                            required
+                    ></textarea>
+                </div>
+
+                <!-- SEND-KNAP -->
+                <button type="submit"
+                        class="button button--primary contact__submit">
+                    Send besked
+                    <span aria-hidden="true">→</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- BOOKING – CTA SEKTION -->
+<section class="booking-cta">
+
+    <div class="booking-cta__container">
+
+        <!-- DEKORATIV UNDERTITEL -->
+        <p class="booking-cta__subtitle decorative-text">
+            Derma Laserklinik
+        </p>
+
+        <!-- OVERSKRIFT -->
+        <h2>Book en gratis og uforpligtende konsultation</h2>
+
+        <!-- BESKRIVENDE TEKST -->
+        <p class="booking-cta__description">
+            Hvis du er usikker på, hvilken behandling der passer bedst
+            til dig, kan du booke en gratis konsultation. Her vil vi
+            sammen finde den løsning, der giver dig det bedste resultat.
+        </p>
+
+        <!-- CTA-KNAPPER -->
+        <div class="booking-cta__buttons">
+
+            <a href="#booking" class="button button--primary">
+                Book online
+            </a>
+
+            <a href="tel:+4542942053" class="button button--secondary">
+                Ring nu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FAQ SEKTION -->
+<section class="faq" id="faq">
+
+    <div class="faq__container">
+
+        <!-- VENSTRE SIDE -->
+        <div class="faq__intro">
+
+            <p class="faq__subtitle decorative-text">FAQ</p>
+
+            <h2>Ofte stillede spørgsmål</h2>
+
+            <p class="faq__description">
+                Her finder du svar på de mest almindelige spørgsmål
+                om vores behandlinger, forløb og behandlingstider.
+            </p>
+
+            <!-- Dekorativ grafik her -->
+            <img src="faelles/pynt.png" alt="" class="faq__illustration">
+
+        </div>
+
+
+        <!-- HØJRE SIDE – SPØRGSMÅL -->
+        <div class="faq__list">
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvad er adressen?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>Over Bølgen 2A, 1, 2670 Greve.</p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvor ligger det i Waves?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Klinikken ligger i sundhedsgangen på 1. sal.
+                        Man kan både komme op ved siden af kioskbien,
+                        der ligger ved siden af Bilka, og ved siden af
+                        Desi Bazar.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvad er prisen på botox, og skal jeg komme til konsultation?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Prisen kommer an på antallet af områder.
+                        Ja, hvis det er første gang, du er kunde her,
+                        laver lægen en forundersøgelse på dig.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvor lang tid holder botox?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Botox er ikke permanent, det holder i ca. 4 måneder.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvilken lasermaskine bliver brugt?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Vi gør brug af en SHR-diodelasermaskine.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvad er prisen, og hvor mange behandlinger skal man have?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Prisen afhænger af, hvilke kropsdele du ønsker
+                        behandlet. Antallet af behandlinger afhænger af,
+                        hvor højt der bliver skruet op for maskinen.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvad skal jeg gøre inden min laserbehandling?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Inden din laserbehandling skal du barbere området
+                        24 timer inden. Undgå sol og selvbruner 4-6 uger
+                        inden. Gør ingen brug af creme, olie og deodorant
+                        på området.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Hvad hvis jeg har en tatovering, men ønsker
+                    laserbehandling på området?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Vi laserbehandler ikke områder med tatovering.
+                    </p>
+                </div>
+            </details>
+
+
+            <details class="faq__item">
+                <summary class="faq__question">
+                    Er du sygeplejerske?
+                    <span class="faq__arrow"></span>
+                </summary>
+
+                <div class="faq__answer">
+                    <p>
+                        Ja, jeg er både kosmetisk sygeplejerske
+                        og almindelig sygeplejerske.
+                    </p>
+                </div>
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer__container">
+
+        <!-- FOOTER TOP -->
+        <div class="footer__top">
+
+            <div class="footer__branding">
+
+                <div class="footer__brand-text">
+                    <p class="footer__subtitle decorative-text">
+                        Eksklusive behandlinger i trygge omgivelser
+                    </p>
+
+                    <h2>Derma laserklinik</h2>
+                </div>
+
+                <a href="#" class="footer__logo">
+                    <img src="faelles/logo.svg" alt="Derma Laserklinik">
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER INDHOLD -->
+        <div class="footer__content">
+
+            <!-- NAVIGATION -->
+            <div class="footer__column">
+
+                <h3>Navigation</h3>
+
+                <nav class="footer__nav">
+                    <a href="#forside">Forside</a>
+                    <a href="#behandlinger">Behandlinger</a>
+                    <a href="#priser">Priser</a>
+                    <a href="#om-klinikken">Om os</a>
+                    <a href="#kontakt">Kontakt</a>
+                    <a href="#gavekort">Gavekort</a>
+                </nav>
+
+            </div>
+
+
+            <!-- KONTAKT -->
+            <div class="footer__column">
+
+                <h3>Kontakt</h3>
+
+                <div class="footer__contact">
+
+                    <a
+                            href="https://www.google.com/maps/search/?api=1&query=Over+B%C3%B8lgen+2A%2C+1%2C+2670+Greve"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="footer__contact-link"
+                    >
+                        <i class="fa-solid fa-location-dot footer__icon"></i>
+                        Over Bølgen 2A, 1. 2670 Greve
+                    </a>
+
+                    <p>
+                        <span class="footer__icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </span>
+                        <a href="tel:+4542942053">42 94 20 53</a>
+                    </p>
+
+                    <p>
+                        <span class="footer__icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+                        <a href="mailto:dermalaserklinikk@gmail.com">
+                            dermalaserklinikk@gmail.com
+                        </a>
+                    </p>
+
+                </div>
+
+                <a href="#booking" class="button button--secondary footer__button">
+                    Book
+                </a>
+
+            </div>
+
+
+            <!-- SOCIALE MEDIER -->
+            <div class="footer__column footer__social">
+
+                <h3>Sociale medier</h3>
+
+                <a href="https://www.instagram.com/dermalaserklinik/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer__social-link">
+
+                    <span class="footer__icon">
+                        <i class="fa-brands fa-instagram"></i>
+                    </span>
+
+                    @dermalaserklinik
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BUND -->
+        <div class="footer__bottom">
+
+            <p class="footer__copyright">
+                © 2026 Derma laserklinik
+            </p>
+
+            <div class="footer__legal">
+                <a href="#privatlivspolitik">Privatlivspolitik</a>
+                <a href="#handelsbetingelser">Handelsbetingelser</a>
+                <a href="#cookiepolitik">Cookiepolitik</a>
+                <a href="#afb ud">Afbud</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
 
 
 

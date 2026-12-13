@@ -695,6 +695,698 @@ section {
 
 
 
+/* =========================================
+   KONTAKT – SEKTION
+   ========================================= */
+
+/* Jeg bruger vanilla som baggrund og grid
+   til at placere kontaktinfo og formular
+   ved siden af hinanden. */
+
+.contact {
+    background-color: var(--color-vanilla);
+    padding: 3.75rem 0;
+}
+
+.contact__container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+
+    width: 100%;
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: 0 var(--page-margin);
+}
+
+
+/* =========================================
+   KONTAKT – INFORMATION
+   ========================================= */
+
+.contact__subtitle {
+    margin-bottom: 1.25rem;
+}
+
+.contact__info h2 {
+    margin-bottom: 0.75rem;
+}
+
+.contact__description {
+    margin-bottom: 1.5rem;
+}
+
+
+/* =========================================
+   KONTAKT – BILLEDE
+   ========================================= */
+
+/* Jeg lader billedet fylde hele kolonnen
+   og bruger object-fit til at beskære det. */
+
+.contact__image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.contact__image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.8 / 1;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   KONTAKT – FORMULARBOKS
+   ========================================= */
+
+/* Jeg bruger beige som baggrund og muted gold
+   til kanten omkring kontaktformularen. */
+
+.contact__form-wrapper {
+    background-color: var(--color-beige);
+    border: 1px solid var(--color-muted-gold);
+    border-radius: var(--border-radius);
+
+    padding: 2rem 2.25rem;
+    align-self: stretch;
+}
+
+.contact__form-wrapper h2 {
+    margin-bottom: 1rem;
+}
+
+
+/* =========================================
+   KONTAKT – FORMULARFELTER
+   ========================================= */
+
+/* Jeg bruger grid til at placere navn og e-mail
+   ved siden af hinanden på desktop. */
+
+.contact__form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.875rem 2.5rem;
+}
+
+.contact__field {
+    min-width: 0;
+}
+
+/* Jeg lader emne og besked fylde begge kolonner. */
+
+.contact__field--full {
+    grid-column: 1 / -1;
+}
+
+/* Jeg giver alle inputfelter samme udseende,
+   så formularen får et ensartet design. */
+
+.contact__field input,
+.contact__field textarea {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    color: var(--color-dark-brown);
+
+    background-color: var(--color-vanilla);
+    border: 1px solid var(--color-muted-gold);
+    border-radius: 0.75rem;
+
+    padding: 0.875rem 1.125rem;
+    outline: none;
+}
+
+/* Jeg tilpasser højden på tekstfelterne. */
+
+.contact__field input {
+    height: 2.5rem;
+}
+
+.contact__field textarea {
+    min-height: 7.25rem;
+    resize: vertical;
+}
+
+/* Jeg ændrer kanten, når brugeren skriver
+   i et felt, så det er tydeligt, hvor fokus er. */
+
+.contact__field input:focus,
+.contact__field textarea:focus {
+    border-color: var(--color-deep-antique-gold);
+}
+
+/* Jeg tilpasser placeholder-tekstens farve. */
+
+.contact__field input::placeholder,
+.contact__field textarea::placeholder {
+    color: var(--color-dark-brown);
+    opacity: 1;
+}
+
+
+/* =========================================
+   KONTAKT – SEND-KNAP
+   ========================================= */
+
+/* Jeg placerer send-knappen i venstre side
+   og tilpasser den til formularens design. */
+
+.contact__submit {
+    justify-self: start;
+    gap: 1.5rem;
+    margin-top: 0;
+}
+
+
+/* =========================================
+   TILGÆNGELIGHED
+   ========================================= */
+
+/* Jeg skjuler labels visuelt, men beholder dem
+   til skærmlæsere og andre hjælpemidler. */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   BOOKING – CTA SEKTION
+   ========================================= */
+
+/* Jeg bruger warm cream som baggrund og
+   en tynd muted gold-kant øverst og nederst. */
+
+.booking-cta {
+    background-color: var(--color-warm-cream);
+    border-top: 1px solid var(--color-muted-gold);
+    border-bottom: 1px solid var(--color-muted-gold);
+
+    padding: 3rem var(--page-margin);
+    text-align: center;
+}
+
+/* Jeg begrænser indholdets bredde og centrerer
+   det, så sektionen får et harmonisk udtryk. */
+
+.booking-cta__container {
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   BOOKING – TEKST
+   ========================================= */
+
+/* Jeg bruger den dekorative skrifttype
+   til klinikkens navn over overskriften. */
+
+.booking-cta__subtitle {
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg giver overskriften luft til brødteksten. */
+
+.booking-cta h2 {
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg begrænser tekstens bredde og centrerer den,
+   så den er behagelig at læse. */
+
+.booking-cta__description {
+    max-width: 75rem;
+    margin: 0 auto 1.5rem;
+}
+
+
+/* =========================================
+   BOOKING – CTA KNAPPER
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere knapperne
+   ved siden af hinanden med ensartet afstand. */
+
+.booking-cta__buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3.25rem;
+}
+
+/* Jeg giver begge knapper samme bredde,
+   så de fremstår ensartede. */
+
+.booking-cta__buttons .button {
+    min-width: 9.375rem;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   FAQ – SEKTION
+   ========================================= */
+
+/* Jeg bruger en grid-opdeling, så introduktionen
+   ligger til venstre og spørgsmålene til højre. */
+
+.faq {
+    padding: 5rem var(--page-margin);
+    background-color: var(--color-background);
+}
+
+.faq__container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 4rem;
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   FAQ – INTRODUKTION
+   ========================================= */
+
+/* Jeg lader introduktionen fylde mindre end
+   spørgsmålslisten, så fokus er på FAQ'en. */
+
+.faq__intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.faq__subtitle {
+    margin-bottom: 1.5rem;
+}
+
+.faq__intro h2 {
+    margin-bottom: 1rem;
+}
+
+.faq__description {
+    max-width: 30rem;
+}
+
+/* Jeg bruger illustrationen som et dekorativt
+   element under introduktionsteksten. */
+
+.faq__illustration {
+    display: block;
+    width: 75%;
+    max-width: 22rem;
+    height: auto;
+    margin: 5rem auto 0;
+}
+
+
+/* =========================================
+   FAQ – SPØRGSMÅL
+   ========================================= */
+
+/* Jeg placerer spørgsmålene i en lodret liste
+   med ensartet afstand mellem hvert felt. */
+
+.faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+
+/* =========================================
+   FAQ – DE ENKELTE FELTER
+   ========================================= */
+
+/* Jeg bruger muted gold som en tynd stroke
+   rundt om hvert spørgsmål. */
+
+.faq__item {
+    border: 0.0625rem solid var(--color-muted-gold);
+    border-radius: 1rem;
+    background-color: var(--color-background);
+    overflow: hidden;
+}
+
+
+/* =========================================
+   FAQ – SPØRGSMÅL
+   ========================================= */
+
+/* Jeg bruger summary som det klikbare område,
+   der åbner og lukker svaret. */
+
+.faq__question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    padding: 1rem 1.5rem;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-dark-brown);
+
+    list-style: none;
+    cursor: pointer;
+}
+
+/* Jeg fjerner browserens standardpil. */
+
+.faq__question::-webkit-details-marker {
+    display: none;
+}
+
+.faq__question::marker {
+    content: "";
+}
+
+
+/* =========================================
+   FAQ – PIL
+   ========================================= */
+
+/* Jeg laver pilen med CSS, så den passer
+   til resten af hjemmesidens design. */
+
+.faq__arrow {
+    flex-shrink: 0;
+    width: 0.75rem;
+    height: 0.75rem;
+
+    border-right: 0.125rem solid var(--color-dark-brown);
+    border-bottom: 0.125rem solid var(--color-dark-brown);
+
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+/* Jeg drejer pilen, når spørgsmålet er åbent. */
+
+.faq__item[open] .faq__arrow {
+    transform: rotate(225deg);
+}
+
+
+/* =========================================
+   FAQ – SVAR
+   ========================================= */
+
+/* Jeg giver svaret luft under spørgsmålet,
+   så teksten er nem at læse. */
+
+.faq__answer {
+    padding: 0 1.5rem 1.25rem;
+}
+
+.faq__answer p {
+    line-height: 1.7;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   FOOTER – GENERELT
+   ========================================= */
+
+/* Jeg bruger mørkebrun som baggrund, så footeren
+   skaber en tydelig afslutning på hjemmesiden. */
+
+.footer {
+    background-color: var(--color-dark-brown);
+    color: var(--color-vanilla);
+    padding: 2.5rem var(--page-margin) 1rem;
+    font-size: 0.875rem;
+}
+
+.footer__container {
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   FOOTER – BRANDING
+   ========================================= */
+
+/* Jeg placerer klinikkens tekst og logo i hver
+   sin side af den øverste del af footeren. */
+
+.footer__branding {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 0.0625rem solid var(--color-muted-gold);
+}
+
+.footer__brand-text {
+    max-width: 35rem;
+}
+
+.footer__subtitle {
+    color: var(--color-antique-gold);
+    margin-bottom: 1rem;
+}
+
+.footer__branding h2 {
+    color: var(--color-vanilla);
+    font-size: 2.25rem;
+    font-weight: 400;
+}
+
+.footer__logo img {
+    display: block;
+    width: 4.5rem;
+    height: auto;
+}
+
+
+/* =========================================
+   FOOTER – INDHOLD
+   ========================================= */
+
+/* Jeg bruger tre kolonner til navigation,
+   kontaktinformation og sociale medier. */
+
+.footer__content {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr auto;
+    gap: 3rem;
+    padding: 2rem 0;
+}
+
+
+/* =========================================
+   FOOTER – KOLONNER
+   ========================================= */
+
+/* Jeg bruger antique gold til overskrifterne,
+   så de skiller sig ud fra den lyse brødtekst. */
+
+.footer__column h3 {
+    color: var(--color-antique-gold);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+
+/* =========================================
+   FOOTER – NAVIGATION
+   ========================================= */
+
+/* Jeg placerer navigationslinks lodret
+   med ensartet afstand mellem hvert link. */
+
+.footer__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.footer__nav a,
+.footer__contact a,
+.footer__social-link {
+    color: var(--color-vanilla);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer__nav a:hover,
+.footer__contact a:hover,
+.footer__social-link:hover {
+    color: var(--color-antique-gold);
+}
+
+
+/* =========================================
+   FOOTER – KONTAKT
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere ikoner
+   og kontaktoplysninger på samme linje. */
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer__contact p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.footer__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 1.125rem;
+    color: var(--color-antique-gold);
+    font-size: 1.125rem;
+}
+
+
+/* =========================================
+   FOOTER – BOOK KNAP
+   ========================================= */
+
+/* Jeg tilpasser den eksisterende sekundære knap,
+   så den får en lys kant og tekst i footeren. */
+
+.footer__button {
+    color: var(--color-vanilla);
+    border-color: var(--color-vanilla);
+    background-color: transparent;
+    min-width: 6rem;
+    margin-top: 1.5rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.footer__button:hover {
+    background-color: var(--color-vanilla);
+    color: var(--color-dark-brown);
+    border-color: var(--color-vanilla);
+}
+
+
+/* =========================================
+   FOOTER – SOCIALE MEDIER
+   ========================================= */
+
+/* Jeg placerer Instagram-linket på én linje
+   sammen med det tilhørende ikon. */
+
+.footer__social {
+    justify-self: end;
+}
+
+.footer__social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+/* =========================================
+   FOOTER – BUND
+   ========================================= */
+
+/* Jeg adskiller copyright og juridiske links
+   fra resten af footeren med en tynd stroke. */
+
+.footer__bottom {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    border-top: 0.0625rem solid var(--color-muted-gold);
+    padding-top: 1rem;
+}
+
+.footer__copyright {
+    color: var(--color-vanilla);
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer__legal a {
+    color: var(--color-vanilla);
+    font-size: 0.75rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer__legal a:hover {
+    color: var(--color-antique-gold);
+}
+
+
+
+
+
+
+
+
 
 
 
@@ -954,6 +1646,327 @@ section {
     }
 
 
+
+
+    /* =========================================
+   KONTAKT – MOBIL
+   ========================================= */
+
+
+    /* Jeg reducerer afstanden omkring sektionen
+       og placerer elementerne i én kolonne. */
+
+    .contact {
+        padding: 2rem 0;
+    }
+
+    .contact__container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0 var(--page-margin);
+    }
+
+
+    /* Jeg tilpasser afstanden mellem
+       kontaktoverskriften og billedet. */
+
+    .contact__subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .contact__info h2 {
+        margin-bottom: 0.5rem;
+    }
+
+    .contact__description {
+        margin-bottom: 1rem;
+    }
+
+
+    /* Jeg tilpasser billedets format til mobil. */
+
+    .contact__image img {
+        aspect-ratio: 1.8 / 1;
+    }
+
+
+    /* Jeg reducerer formularens indvendige
+       afstand, så den passer til mobilskærmen. */
+
+    .contact__form-wrapper {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .contact__form-wrapper h2 {
+        margin-bottom: 0.875rem;
+    }
+
+
+    /* Jeg placerer alle formularfelter
+       under hinanden på mobil. */
+
+    .contact__form {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .contact__field--full {
+        grid-column: auto;
+    }
+
+    .contact__field input {
+        height: 2.5rem;
+    }
+
+    .contact__field textarea {
+        min-height: 5.5rem;
+    }
+
+
+
+    /* =========================================
+   BOOKING – CTA MOBIL index
+   ========================================= */
+
+    /* Jeg reducerer sektionens afstande
+      og tilpasser indholdet til mobil. */
+
+    .booking-cta {
+        padding: 2.25rem 1.5rem;
+    }
+
+    /* Jeg reducerer afstanden mellem
+       undertitel og overskrift. */
+
+    .booking-cta__subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .booking-cta h2 {
+        margin-bottom: 0.75rem;
+    }
+
+    /* Jeg giver brødteksten lidt luft
+       og sørger for, at den er centreret. */
+
+    .booking-cta__description {
+        margin-bottom: 1.25rem;
+    }
+
+    /* Jeg placerer knapperne under hinanden
+       og giver dem samme bredde. */
+
+    .booking-cta__buttons {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .booking-cta__buttons .button {
+        width: 9.375rem;
+        min-width: 0;
+    }
+
+
+
+    /* =========================================
+       FAQ – MOBIL index
+       ========================================= */
+
+    /* Jeg ændrer layoutet til én kolonne,
+      så introduktion og spørgsmål stables. */
+
+    .faq {
+        padding: 3.5rem 1.5rem;
+    }
+
+    .faq__container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /* Jeg tilpasser introduktionen til mobil. */
+
+    .faq__intro h2 {
+        margin-bottom: 0.75rem;
+    }
+
+    .faq__subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .faq__description {
+        max-width: 100%;
+    }
+
+    /* Jeg placerer illustrationen vandret
+       under introduktionsteksten. */
+
+    .faq__illustration {
+        width: 65%;
+        max-width: 14rem;
+        margin: 0.5rem auto 0;
+    }
+
+    /* Jeg giver spørgsmålene lidt mere
+       afstand, så de er nemme at trykke på. */
+
+    .faq__list {
+        gap: 0.5rem;
+    }
+
+    .faq__question {
+        padding: 1rem 1.25rem;
+        gap: 1rem;
+        font-size: 1rem;
+    }
+
+    .faq__answer {
+        padding: 0 1.25rem 1.25rem;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* =========================================
+       FOOTER – MOBIL
+       ========================================= */
+
+    /* Jeg reducerer sidemargener og afstande,
+       så footeren passer til mobilskærmen. */
+
+    .footer {
+        padding: 1.75rem 1.5rem 1rem;
+    }
+
+
+    /* =====================================
+       FOOTER – BRANDING MOBIL
+       ===================================== */
+
+    .footer__branding {
+        gap: 1rem;
+        padding-bottom: 2rem;
+    }
+
+    .footer__brand-text {
+        max-width: 17rem;
+    }
+
+    .footer__subtitle {
+        margin-bottom: 0.75rem;
+    }
+
+    .footer__branding h2 {
+        font-size: 2rem;
+    }
+
+    .footer__logo img {
+        width: 3.5rem;
+    }
+
+
+    /* =====================================
+       FOOTER – INDHOLD MOBIL
+       ===================================== */
+
+    /* Jeg ændrer de tre kolonner til én kolonne,
+       så indholdet bliver stablet lodret. */
+
+    .footer__content {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 0;
+    }
+
+    .footer__column {
+        padding: 2rem 0;
+        border-bottom: 0.0625rem solid var(--color-muted-gold);
+    }
+
+    .footer__column h3 {
+        margin-bottom: 1rem;
+    }
+
+
+    /* =====================================
+       FOOTER – NAVIGATION MOBIL
+       ===================================== */
+
+    .footer__nav {
+        gap: 0.5rem;
+    }
+
+
+    /* =====================================
+       FOOTER – KONTAKT MOBIL
+       ===================================== */
+
+    .footer__contact {
+        gap: 0.75rem;
+    }
+
+    .footer__contact p {
+        font-size: 1rem;
+    }
+
+    .footer__button {
+        margin-top: 1.5rem;
+    }
+
+
+    /* =====================================
+       FOOTER – SOCIALE MEDIER MOBIL
+       ===================================== */
+
+    .footer__social {
+        justify-self: stretch;
+    }
+
+
+    /* =====================================
+       FOOTER – BUND MOBIL
+       ===================================== */
+
+    /* Jeg placerer copyright og juridiske links
+       lodret, så de ikke bliver presset sammen. */
+
+    .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding-top: 1rem;
+    }
+
+    .footer__legal {
+        gap: 1rem 1.5rem;
+    }
 
 
 }
