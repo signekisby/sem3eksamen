@@ -1800,6 +1800,7 @@ section {
 
 
 
+
 /* =========================================
    FOOTER – GENERELT
    ========================================= */
@@ -1892,6 +1893,13 @@ section {
     padding: 2rem 0;
 }
 
+/* Jeg fjerner den globale afstand fra section-elementerne,
+   så footerens kolonner ikke får unødvendig luft. */
+
+.footer__content > .footer__column {
+    margin-bottom: 0;
+}
+
 
 /* =========================================
    FOOTER – KOLONNER
@@ -1947,6 +1955,7 @@ section {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+    font-style: normal;
 }
 
 .footer__contact p {
@@ -2046,10 +2055,6 @@ section {
     color: var(--color-antique-gold);
 }
 
-/* Jeg fjerner standard kursiv fra address-elementet */
-.footer__contact {
-    font-style: normal;
-}
 
 
 
@@ -2900,25 +2905,19 @@ MOBIL – BEHANDLINGER FORKLARET
 
 
 
+
+
+
     /* =========================================
        FOOTER – MOBIL
        ========================================= */
-
-    /* Jeg reducerer sidemargener og afstande,
-       så footeren passer til mobilskærmen. */
 
     .footer {
         padding: 1.75rem 1.5rem 1rem;
     }
 
 
-    /* =====================================
-   FOOTER – BRANDING MOBIL
-   ===================================== */
-
-    /* Jeg placerer branding-elementerne lodret
-       og venstrestiller dem, så de følger resten
-       af footerens layout på mobil. */
+    /* BRANDING */
 
     .footer__branding {
         grid-template-columns: 1fr;
@@ -2940,8 +2939,6 @@ MOBIL – BEHANDLINGER FORKLARET
         font-size: 2rem;
     }
 
-    /* Jeg placerer Trustpilot under klinikkens tekst. */
-
     .footer__trustpilot {
         grid-row: 2;
         justify-self: start;
@@ -2950,8 +2947,6 @@ MOBIL – BEHANDLINGER FORKLARET
     .footer__trustpilot img {
         width: 10rem;
     }
-
-    /* Jeg placerer logoet under Trustpilot. */
 
     .footer__logo {
         grid-row: 3;
@@ -2963,22 +2958,25 @@ MOBIL – BEHANDLINGER FORKLARET
     }
 
 
-    /* =====================================
-       FOOTER – INDHOLD MOBIL
-       ===================================== */
-
-    /* Jeg ændrer de tre kolonner til én kolonne,
-       så indholdet bliver stablet lodret. */
+    /* INDHOLD */
 
     .footer__content {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
         gap: 0;
         padding: 0;
     }
 
-    .footer__column {
-        padding: 2rem 0;
+    .footer__content > .footer__column {
+        display: block;
+        width: 100%;
+        margin-bottom: 0;
+        padding: 1rem 0;
         border-bottom: 0.0625rem solid var(--color-muted-gold);
+    }
+
+    .footer__content > .footer__column:last-child {
+        border-bottom: none;
     }
 
     .footer__column h3 {
@@ -2986,18 +2984,14 @@ MOBIL – BEHANDLINGER FORKLARET
     }
 
 
-    /* =====================================
-       FOOTER – NAVIGATION MOBIL
-       ===================================== */
+    /* NAVIGATION */
 
     .footer__nav {
         gap: 0.5rem;
     }
 
 
-    /* =====================================
-       FOOTER – KONTAKT MOBIL
-       ===================================== */
+    /* KONTAKT */
 
     .footer__contact {
         gap: 0.75rem;
@@ -3012,21 +3006,14 @@ MOBIL – BEHANDLINGER FORKLARET
     }
 
 
-    /* =====================================
-       FOOTER – SOCIALE MEDIER MOBIL
-       ===================================== */
+    /* SOCIALE MEDIER */
 
     .footer__social {
         justify-self: stretch;
     }
 
 
-    /* =====================================
-       FOOTER – BUND MOBIL
-       ===================================== */
-
-    /* Jeg placerer copyright og juridiske links
-       lodret, så de ikke bliver presset sammen. */
+    /* BUND */
 
     .footer__bottom {
         flex-direction: column;
@@ -3038,6 +3025,9 @@ MOBIL – BEHANDLINGER FORKLARET
     .footer__legal {
         gap: 1rem 1.5rem;
     }
+
+
+
 
 
 }
