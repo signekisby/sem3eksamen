@@ -1516,6 +1516,268 @@ section {
 
 
 
+/* =========================================
+   UNDERSIDER - PRISER
+   ========================================= */
+
+/* =========================================
+   PRISER – HERO
+   ========================================= */
+
+/* Jeg bruger position relative, så billedet
+   og indholdet kan placeres i forhold til
+   hero-sektionen. */
+
+.prices-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 43.75rem;
+    overflow: hidden;
+    background-color: var(--color-vanilla);
+}
+
+
+/* =========================================
+   PRISER – HERO-BILLEDE
+   ========================================= */
+
+/* Jeg placerer billedet i hele hero-sektionen,
+   så det fungerer som baggrund. */
+
+.prices-hero__picture {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.prices-hero__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   PRISER – HERO-INDHOLD
+   ========================================= */
+
+/* Jeg placerer tekst og knapper oven på billedet
+   og holder indholdet samlet i en lodret struktur. */
+
+.prices-hero__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 3rem var(--page-margin);
+    gap: 1.5rem;
+}
+
+
+/* =========================================
+   PRISER – HERO-TEKST
+   ========================================= */
+
+/* Jeg begrænser tekstens bredde, så den
+   ikke kommer for tæt på motivet i billedet. */
+
+.prices-hero__text {
+    max-width: 38rem;
+}
+
+.prices-hero__subtitle {
+    color: var(--color-deep-antique-gold);
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg skaber afstand mellem overskriften
+   og den efterfølgende beskrivelse. */
+
+.prices-hero__text h1 {
+    margin-bottom: 1rem;
+}
+
+/* Jeg begrænser brødtekstens bredde,
+   så den er behagelig at læse. */
+
+.prices-hero__description {
+    max-width: 33rem;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   PRISER – HERO-KNAPPER
+   ========================================= */
+
+/* Jeg placerer knapperne under teksten,
+   så de ikke overlapper brødteksten. */
+
+.prices-hero__buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PRISER – GENERELT
+   ========================================= */
+
+/* Jeg samler alle prisoversigterne i én sektion
+   med afstand mellem de enkelte prisbokse. */
+
+.prices {
+    max-width: 100rem;
+    margin: 0 auto;
+    padding: var(--section-spacing) var(--page-margin);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+
+/* =========================================
+   PRISER – OVERSKRIFT
+   ========================================= */
+
+/* Jeg placerer overskriften over prisboksene,
+   så sidens indhold får en tydelig introduktion. */
+
+.prices__header {
+    width: 100%;
+    max-width: 55rem;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
+
+.prices__subtitle {
+    color: var(--color-deep-antique-gold);
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================================
+   PRISER – PRISBOKSE
+   ========================================= */
+
+/* Jeg bruger afrundede hjørner og indvendig
+   afstand, så hver prisoversigt fremstår som
+   en selvstændig og overskuelig boks. */
+
+.prices__card {
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    width: 100%;
+    max-width: 55rem;
+}
+
+
+/* Jeg skifter mellem beige og warm cream,
+   så prisoversigterne bliver visuelt adskilt. */
+
+.prices__card--beige {
+    background-color: var(--color-beige);
+}
+
+.prices__card--cream {
+    background-color: var(--color-warm-cream);
+}
+
+
+/* =========================================
+   PRISER – BOKSOVERSKRIFTER
+   ========================================= */
+
+/* Jeg placerer behandlingsnavnet øverst
+   i hver prisboks. */
+
+.prices__card h2 {
+    margin-bottom: 0.5rem;
+}
+
+
+/* =========================================
+   PRISER – PRISTABEL
+   ========================================= */
+
+/* Jeg bruger en tabel til at holde
+   behandlinger og priser på samme linje. */
+
+.prices__table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+
+/* Jeg lader behandlingsnavnet fylde resten
+   af rækken og reserverer plads til prisen. */
+
+.prices__table th {
+    width: auto;
+    text-align: left;
+    font-weight: 400;
+}
+
+.prices__table td {
+    width: 7rem;
+    text-align: right;
+    white-space: nowrap;
+}
+
+
+/* Jeg bruger muted gold som tynde linjer
+   mellem priserne for at skabe struktur. */
+
+.prices__table tr:not(:last-child) {
+    border-bottom: 0.0625rem solid var(--color-muted-gold);
+}
+
+.prices__table th,
+.prices__table td {
+    padding: 0.75rem 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2479,6 +2741,122 @@ MOBIL – BEHANDLINGER FORKLARET
 
 
 
+
+
+
+
+
+
+
+
+    /* =========================================
+       UNDERSIDE PRISER
+       ========================================= */
+
+    /* =========================================
+       PRISER – HERO MOBIL
+       ========================================= */
+
+    /* Jeg gør hero-sektionen højere på mobil,
+      så der er plads til tekst, billede og knapper. */
+
+    .prices-hero {
+        min-height: 52rem;
+        align-items: stretch;
+    }
+
+    /* Jeg lader mobilbilledet fylde hele sektionen
+       og placerer motivet mod bunden. */
+
+    .prices-hero__image {
+        object-position: center bottom;
+    }
+
+    /* Jeg placerer teksten øverst og knapperne
+       nederst i hero-sektionen. */
+
+    .prices-hero__content {
+        justify-content: space-between;
+        padding: 1.5rem;
+        padding-bottom: 2rem;
+        gap: 1.5rem;
+    }
+
+    .prices-hero__text {
+        max-width: 100%;
+    }
+
+    .prices-hero__subtitle {
+        margin-bottom: 1.5rem;
+    }
+
+    .prices-hero__description {
+        max-width: 100%;
+        margin-top: 1.5rem;
+        line-height: 1.5;
+    }
+
+    /* Jeg placerer knapperne ved siden af hinanden
+       nederst i hero-sektionen. */
+
+    .prices-hero__buttons {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        width: 100%;
+        gap: 0.75rem;
+        margin-top: auto;
+    }
+
+    .prices-hero__buttons .button {
+        width: 100%;
+        padding: 1rem 0.5rem;
+        white-space: nowrap;
+    }
+
+
+
+
+
+
+
+
+    /* =========================================
+       PRISER BOKSE – MOBIL
+       ========================================= */
+
+    /* Jeg reducerer afstandene, så prisoversigterne
+           passer til mobilskærmens bredde. */
+
+    .prices {
+        padding: var(--section-spacing) 1.5rem;
+        gap: 1rem;
+    }
+
+    .prices__header {
+        margin-bottom: 0.5rem;
+    }
+
+
+    /* Jeg reducerer den indvendige afstand
+       i prisboksene på mindre skærme. */
+
+    .prices__card {
+        padding: 1.25rem;
+    }
+
+
+    /* Jeg gør rækkerne lidt lavere på mobil,
+       så prisoversigterne ikke bliver unødigt lange. */
+
+    .prices__table th,
+    .prices__table td {
+        padding: 0.5rem 0;
+        font-size: 0.875rem;
+    }
+
+    .prices__table td {
+        width: 5.5rem;
+    }
 
 
 
