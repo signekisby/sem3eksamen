@@ -1,4 +1,3 @@
-
 /* =========================================
    01. GOOGLE FONTS
    ========================================= */
@@ -23,7 +22,6 @@
     --color-vanilla: #FFFCF6;
     --color-warm-cream: #F5EDE1;
     --color-beige: #E9DCC9;
-    --color-sand: #D8C3A6;
 
     /* Gyldne og varme nuancer */
     --color-muted-gold: #B9A087;
@@ -41,7 +39,6 @@
     --color-background: var(--color-vanilla);
     --color-text: var(--color-dark-brown);
     --color-heading: var(--color-dark-brown);
-    --color-accent: var(--color-deep-antique-gold);
 
 
     /* =====================================
@@ -79,7 +76,6 @@
     /* Jeg bruger ingen synlige kanter på mine kort
        eller knapper, medmindre et element kræver det. */
 
-    --border-width: 0;
 }
 
 
@@ -246,20 +242,6 @@ a {
 
 
 /* =========================================
-   CTA – AFSTAND
-   ========================================= */
-
-/* Jeg bruger flexbox til at placere knapperne
-   ved siden af hinanden med ensartet afstand. */
-
-.hero__buttons {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-}
-
-
-/* =========================================
    12. BOKSE OG KORT
    ========================================= */
 
@@ -294,14 +276,6 @@ section {
     padding-left: var(--page-margin);
     padding-right: var(--page-margin);
 }
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -390,12 +364,6 @@ section {
 }
 
 
-
-
-
-
-
-
 /* =========================================
    BURGERMENU
    ========================================= */
@@ -432,20 +400,6 @@ section {
 
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -544,19 +498,9 @@ section {
     left: 4.2%;
     bottom: 17%;
     display: flex;
+    align-items: center;
     gap: 2.5rem;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -612,9 +556,6 @@ section {
 }
 
 
-
-
-
 /* Jeg skjuler overskriften visuelt, men gør den tilgængelig for skærmlæsere */
 .visually-hidden {
     position: absolute;
@@ -627,19 +568,6 @@ section {
     white-space: nowrap;
     border: 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -749,15 +677,6 @@ section {
 .about__doctor-content p:not(.about__subtitle) {
     margin-bottom: 1rem;
 }
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -934,23 +853,6 @@ section {
 /* Jeg skjuler labels visuelt, men beholder dem
    til skærmlæsere og andre hjælpemidler. */
 
-.visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
-
-
-
-
-
-
 
 /* =========================================
    ANMELDELSER
@@ -1002,23 +904,6 @@ section {
     justify-content: center;
     gap: 1.25rem;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -1185,12 +1070,6 @@ section {
 }
 
 
-
-
-
-
-
-
 /* =========================================
    BOOKING – CTA SEKTION
    ========================================= */
@@ -1262,33 +1141,6 @@ section {
 .booking-cta__buttons .button {
     min-width: 9.375rem;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -1372,15 +1224,6 @@ section {
 }
 
 
-
-
-
-
-
-
-
-
-
 /* =========================================
    BEHANDLINGER – OVERSIGT
    ========================================= */
@@ -1418,12 +1261,6 @@ section {
 .treatment-card h3 {
     margin-bottom: 1rem;
 }
-
-
-
-
-
-
 
 
 /* =========================================
@@ -1510,26 +1347,6 @@ section {
     padding-left: 1.5rem;
     line-height: 1.6;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -1638,16 +1455,8 @@ section {
     display: flex;
     align-items: center;
     gap: 1.5rem;
+    margin-top: 2rem;
 }
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -1769,36 +1578,6 @@ section {
 .prices__table td {
     padding: 0.75rem 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =========================================
@@ -2056,36 +1835,6 @@ section {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* =========================================
    14. RESPONSIVE DESIGN – MOBIL
    ========================================= */
@@ -2149,15 +1898,16 @@ section {
     }
 
 
-
-
     /* =========================================
    MOBILNAVIGATION
    ========================================= */
 
-    /* Jeg placerer elementerne i navbaren */
+    /* Jeg placerer navbaren øverst og holder den fast under scroll. */
     .navbar {
-        position: relative;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
         padding: 0.875rem 1.5rem;
     }
 
@@ -2212,20 +1962,9 @@ section {
     }
 
 
-    /* Jeg holder navbaren fast i toppen under scroll */
-    .navbar {
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        width: 100%;
-    }
-
-
-
-
     /* =====================================
-       HERO-SEKTION
-       ===================================== */
+   HERO-SEKTION
+   ===================================== */
 
     /* Jeg ændrer hero-sektionen til et lodret layout,
        så teksten vises over billedet på mobil. */
@@ -2261,13 +2000,27 @@ section {
         max-width: 100%;
     }
 
-    /* Jeg placerer mobilbilledet under teksten
+    /* Jeg placerer knapperne lige under teksten
+       med 1 rem afstand. */
+
+    .hero__buttons {
+        position: static;
+        order: 2;
+        display: flex;
+        gap: 1rem;
+        margin-top: 1rem;
+        padding: 0 1.5rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Jeg placerer mobilbilledet under knapperne
        og tilpasser højden efter skærmstørrelsen. */
 
     .hero__picture {
         position: relative;
         inset: auto;
-        order: 2;
+        order: 3;
         display: block;
         width: 100%;
         height: clamp(26.25rem, 115vw, 35rem);
@@ -2282,27 +2035,17 @@ section {
        CTA – KNAPPER
        ===================================== */
 
-    /* Jeg placerer knapperne oven på hero-billedet
-       med afstand til siderne og bunden. */
-
-    .hero__buttons {
-        left: 1.5rem;
-        right: 1.5rem;
-        bottom: 1.5rem;
-        gap: 0.75rem;
-    }
-
-    /* Jeg tilpasser knappernes størrelse til mobil,
-       så de passer til skærmens bredde. */
+    /* Jeg lader knapperne fylde lige meget
+       og tilpasser størrelsen til mobil. */
 
     .button {
         flex: 1;
+        min-width: 0;
         min-height: 3.625rem;
         padding: 0.8125rem 1.375rem;
         font-size: 0.875rem;
         white-space: nowrap;
     }
-
 
     /* =====================================
           kort sektion index
@@ -2326,8 +2069,6 @@ section {
     .benefits__card {
         padding: 1.5rem;
     }
-
-
 
 
     /* =========================================
@@ -2396,8 +2137,6 @@ section {
     }
 
 
-
-
     /* =========================================
    KONTAKT – MOBIL
    ========================================= */
@@ -2464,16 +2203,9 @@ section {
         grid-column: auto;
     }
 
-    .contact__field input {
-        height: 2.5rem;
-    }
-
     .contact__field textarea {
         min-height: 5.5rem;
     }
-
-
-
 
 
     /* =========================================
@@ -2501,12 +2233,6 @@ section {
     .reviews__button .button {
         width: 100%;
     }
-
-
-
-
-
-
 
 
     /* =========================================
@@ -2551,10 +2277,6 @@ section {
     /* Jeg giver spørgsmålene lidt mere
        afstand, så de er nemme at trykke på. */
 
-    .faq__list {
-        gap: 0.5rem;
-    }
-
     .faq__question {
         padding: 1rem 1.25rem;
         gap: 1rem;
@@ -2564,8 +2286,6 @@ section {
     .faq__answer {
         padding: 0 1.25rem 1.25rem;
     }
-
-
 
 
     /* =========================================
@@ -2611,30 +2331,16 @@ section {
     }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     /* =========================================
        MOBIL – BEHANDLINGER UNDERSIDE
        ========================================= */
 
     /* =========================================
-       MOBIL – HERO BEHANDLINGER
-       ========================================= */
+    MOBIL – HERO BEHANDLINGER
+    ========================================= */
+
+    /* Jeg giver hero-sektionen en minimumshøjde
+       og placerer indholdet øverst på mobil. */
 
     .treatments-hero {
         min-height: 59rem;
@@ -2658,7 +2364,7 @@ section {
         object-position: center;
     }
 
-    /* Jeg lader teksten fylde hele bredden på mobil */
+    /* Jeg lader teksten fylde hele bredden på mobil. */
 
     .treatments-hero__content {
         max-width: 100%;
@@ -2677,16 +2383,18 @@ section {
         gap: 1rem;
     }
 
-    /* Jeg placerer knapperne nederst oven på billedet */
+    /* Jeg placerer knapperne lige under teksten
+       med 1 rem afstand. */
 
     .treatments-hero__buttons {
-        left: 1.5rem;
-        right: 1.5rem;
-        bottom: 2rem;
-        gap: .75rem;
+        position: static;
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+        width: 100%;
     }
 
-    /* Jeg lader knapperne fylde lige meget på mobil */
+    /* Jeg lader knapperne fylde lige meget på mobil. */
 
     .treatments-hero__buttons .button {
         flex: 1;
@@ -2696,11 +2404,6 @@ section {
         font-size: .875rem;
         white-space: nowrap;
     }
-
-
-
-
-
 
 
     /* =========================================
@@ -2733,15 +2436,9 @@ section {
     }
 
 
-
     /* =========================================
 MOBIL – BEHANDLINGER FORKLARET
 ========================================= */
-
-    /* Jeg fjerner sidemargenerne, så sektionerne fylder skærmen */
-    .treatments {
-        padding: 0;
-    }
 
     /* Jeg placerer tekst og billede under hinanden */
     .treatment,
@@ -2764,45 +2461,34 @@ MOBIL – BEHANDLINGER FORKLARET
     }
 
 
-
-
-
-
-
-
-
-
-
-
-
     /* =========================================
        UNDERSIDE PRISER
        ========================================= */
 
     /* =========================================
-       PRISER – HERO MOBIL
-       ========================================= */
+     PRISER – HERO MOBIL
+     ========================================= */
 
-    /* Jeg gør hero-sektionen højere på mobil,
-      så der er plads til tekst, billede og knapper. */
+    /* Jeg giver hero-sektionen en minimumshøjde,
+       så der er plads til tekst og baggrundsbillede. */
 
     .prices-hero {
         min-height: 52rem;
         align-items: stretch;
     }
 
-    /* Jeg lader mobilbilledet fylde hele sektionen
-       og placerer motivet mod bunden. */
+    /* Jeg placerer billedets motiv mod bunden
+       af hero-sektionen. */
 
     .prices-hero__image {
         object-position: center bottom;
     }
 
-    /* Jeg placerer teksten øverst og knapperne
-       nederst i hero-sektionen. */
+    /* Jeg placerer indholdet øverst i hero-sektionen
+       og lader elementerne følge naturligt efter hinanden. */
 
     .prices-hero__content {
-        justify-content: space-between;
+        justify-content: flex-start;
         padding: 1.5rem;
         padding-bottom: 2rem;
         gap: 1.5rem;
@@ -2823,27 +2509,24 @@ MOBIL – BEHANDLINGER FORKLARET
     }
 
     /* Jeg placerer knapperne ved siden af hinanden
-       nederst i hero-sektionen. */
+       lige under teksten. */
 
     .prices-hero__buttons {
         display: grid;
         grid-template-columns: 1.2fr 1fr;
         width: 100%;
         gap: 0.75rem;
-        margin-top: auto;
+        margin-top: 1rem;
     }
+
+    /* Jeg sørger for, at knapperne fylder deres
+       respektive kolonner og holder teksten på én linje. */
 
     .prices-hero__buttons .button {
         width: 100%;
         padding: 1rem 0.5rem;
         white-space: nowrap;
     }
-
-
-
-
-
-
 
 
     /* =========================================
@@ -2883,29 +2566,6 @@ MOBIL – BEHANDLINGER FORKLARET
     .prices__table td {
         width: 5.5rem;
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
     /* =========================================
@@ -2970,7 +2630,6 @@ MOBIL – BEHANDLINGER FORKLARET
     .footer__content > .footer__column {
         display: block;
         width: 100%;
-        margin-bottom: 0;
         padding: 1rem 0;
         border-bottom: 0.0625rem solid var(--color-muted-gold);
     }
@@ -2978,18 +2637,6 @@ MOBIL – BEHANDLINGER FORKLARET
     .footer__content > .footer__column:last-child {
         border-bottom: none;
     }
-
-    .footer__column h3 {
-        margin-bottom: 1rem;
-    }
-
-
-    /* NAVIGATION */
-
-    .footer__nav {
-        gap: 0.5rem;
-    }
-
 
     /* KONTAKT */
 
@@ -3001,11 +2648,6 @@ MOBIL – BEHANDLINGER FORKLARET
         font-size: 1rem;
     }
 
-    .footer__button {
-        margin-top: 1.5rem;
-    }
-
-
     /* SOCIALE MEDIER */
 
     .footer__social {
@@ -3015,20 +2657,12 @@ MOBIL – BEHANDLINGER FORKLARET
 
     /* BUND */
 
-    .footer__bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-        padding-top: 1rem;
-    }
 
     .footer__legal {
         gap: 1rem 1.5rem;
     }
 
 
-
-
-
 }
+
 
