@@ -1546,13 +1546,14 @@ section {
    FOOTER – BRANDING
    ========================================= */
 
-/* Jeg placerer klinikkens tekst og logo i hver
-   sin side af den øverste del af footeren. */
+/* Jeg bruger tre kolonner, så klinikkens tekst
+   placeres til venstre, Trustpilot i midten
+   og logoet til højre. */
 
 .footer__branding {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
     gap: 2rem;
     padding-bottom: 2.5rem;
     border-bottom: 0.0625rem solid var(--color-muted-gold);
@@ -1571,6 +1572,25 @@ section {
     color: var(--color-vanilla);
     font-size: 2.25rem;
     font-weight: 400;
+}
+
+/* Jeg centrerer Trustpilot-billedet
+   i den midterste kolonne. */
+
+.footer__trustpilot {
+    justify-self: center;
+}
+
+.footer__trustpilot img {
+    display: block;
+    width: 11rem;
+    height: auto;
+}
+
+/* Jeg placerer logoet helt til højre. */
+
+.footer__logo {
+    justify-self: end;
 }
 
 .footer__logo img {
@@ -2494,11 +2514,18 @@ MOBIL – BEHANDLINGER FORKLARET
 
 
     /* =====================================
-       FOOTER – BRANDING MOBIL
-       ===================================== */
+   FOOTER – BRANDING MOBIL
+   ===================================== */
+
+    /* Jeg placerer branding-elementerne lodret
+       og venstrestiller dem, så de følger resten
+       af footerens layout på mobil. */
 
     .footer__branding {
-        gap: 1rem;
+        grid-template-columns: 1fr;
+        justify-items: start;
+        text-align: left;
+        gap: 1.5rem;
         padding-bottom: 2rem;
     }
 
@@ -2512,6 +2539,24 @@ MOBIL – BEHANDLINGER FORKLARET
 
     .footer__branding h2 {
         font-size: 2rem;
+    }
+
+    /* Jeg placerer Trustpilot under klinikkens tekst. */
+
+    .footer__trustpilot {
+        grid-row: 2;
+        justify-self: start;
+    }
+
+    .footer__trustpilot img {
+        width: 10rem;
+    }
+
+    /* Jeg placerer logoet under Trustpilot. */
+
+    .footer__logo {
+        grid-row: 3;
+        justify-self: start;
     }
 
     .footer__logo img {
