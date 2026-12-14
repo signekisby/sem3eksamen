@@ -104,7 +104,7 @@ body {
     background-color: var(--color-background);
     color: var(--color-text);
     font-family: var(--font-body);
-    font-size: 0.875rem; /* 14px */
+    font-size: 1rem; /* 16px */
     font-weight: 400;
     line-height: 1.6;
 }
@@ -129,7 +129,7 @@ h3 {
 /* H1 – sidens primære overskrift */
 
 h1 {
-    font-size: 3rem; /* 48px */
+    font-size: 2.5rem; /* 40px */
 }
 
 /* H2 – overskrifter til de enkelte sektioner */
@@ -154,7 +154,7 @@ h3 {
 
 p {
     font-family: var(--font-body);
-    font-size: 0.875rem; /* 14px */
+    font-size: 1rem; /* 16px */
     font-weight: 400;
     line-height: 1.6;
 }
@@ -169,7 +169,7 @@ p {
 
 .decorative-text {
     font-family: var(--font-decorative);
-    font-size: 0.75rem; /* 12px */
+    font-size: 0.875rem; /* 14px */
     font-weight: 400;
     color: var(--color-deep-antique-gold);
 }
@@ -201,7 +201,7 @@ a {
     justify-content: center;
 
     font-family: var(--font-body);
-    font-size: 1rem;
+    font-size: 0.875rem; /* 14px */
     font-weight: 700;
 
     padding: 0.9375rem 1.75rem;
@@ -361,6 +361,11 @@ section {
 .navbar__button {
     padding: 1rem 1.875rem;
     flex-shrink: 0;
+}
+
+/* Jeg skjuler mobilens Book-knap på desktop. */
+.navbar__button--mobile {
+    display: none;
 }
 
 
@@ -1846,21 +1851,21 @@ section {
 @media (max-width: 48rem) {
 
     /* =====================================
-       GENERELLE INDSTILLINGER
-       ===================================== */
+   GENERELLE INDSTILLINGER
+   ===================================== */
 
-    /* Jeg reducerer sidemargenerne på mobil,
-       så indholdet får mere plads. */
+    /* Jeg tilpasser sidemargener og afstand
+       mellem sektioner til designmanualens mobilmål. */
 
     :root {
-        --page-margin: 1.5rem;
-        --section-spacing: 4.375rem;
+        --page-margin: 1.5rem;       /* 24px */
+        --section-spacing: 4.375rem; /* 70px */
     }
 
     /* Jeg tilpasser grundstørrelsen på teksten. */
 
     body {
-        font-size: 1rem;
+        font-size: 1rem; /* 16px */
     }
 
 
@@ -1872,37 +1877,44 @@ section {
        efter designmanualens mobilmål. */
 
     h1 {
-        font-size: 2rem;
+        font-size: 2rem; /* 32px */
     }
 
     h2 {
-        font-size: 1.75rem;
+        font-size: 1.5rem; /* 24px */
     }
 
     h3 {
-        font-size: 1.375rem;
+        font-size: 1.25rem; /* 20px */
     }
 
-    /* Jeg gør brødteksten lidt større på mobil,
-       så den er behagelig at læse. */
+    /* Jeg tilpasser brødteksten til mobil. */
 
     p {
-        font-size: 1rem;
+        font-size: 1rem; /* 16px */
+    }
+
+    /* Jeg tilpasser CTA-teksten til designmanualen. */
+
+    .button {
+        font-size: 0.875rem; /* 14px */
+        font-weight: 700;
     }
 
     /* Jeg tilpasser den dekorative tekst til mobil. */
 
     .decorative-text,
     .hero__subtitle {
-        font-size: 0.875rem;
+        font-size: 0.875rem; /* 14px */
     }
 
 
     /* =========================================
-   MOBILNAVIGATION
-   ========================================= */
+     MOBILNAVIGATION
+     ========================================= */
 
     /* Jeg placerer navbaren øverst og holder den fast under scroll. */
+
     .navbar {
         position: sticky;
         top: 0;
@@ -1911,7 +1923,8 @@ section {
         padding: 0.875rem 1.5rem;
     }
 
-    /* Jeg viser burgermenuen på mobil */
+    /* Jeg viser burgermenuen på mobil. */
+
     .navbar__toggle {
         display: flex;
         margin-left: auto;
@@ -1939,26 +1952,51 @@ section {
         z-index: 10;
     }
 
-    /* Jeg viser navigationen, når menuen åbnes */
+    /* Jeg viser navigationen, når menuen åbnes. */
+
     .navbar__nav.is-open {
         display: flex;
     }
 
-    /* Jeg giver hvert link luft */
+    /* Jeg giver hvert navigationslink luft. */
+
     .navbar__nav a {
         width: 100%;
         padding: 1rem 0;
         border-bottom: 1px solid var(--color-beige);
     }
 
-    /* Jeg fjerner den sidste streg */
+    /* Jeg fjerner den sidste streg fra navigationen. */
+
     .navbar__nav a:last-child {
         border-bottom: none;
     }
 
-    /* Jeg tilpasser book-knappen til mobil */
-    .navbar__button {
+    /* Jeg skjuler den almindelige Book-knap i navbaren på mobil. */
+
+    .navbar > .navbar__button {
         display: none;
+    }
+
+    /* Jeg viser Book-knappen nederst i burgermenuen. */
+
+    .navbar__nav .navbar__button--mobile {
+        display: inline-flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 1rem;
+        padding: 0.875rem 1.5rem;
+        border-bottom: none;
+    }
+
+    .navbar__nav .navbar__button--mobile {
+        color: var(--color-vanilla);
+        background-color: var(--color-dark-brown);
+        text-decoration: none;
+    }
+
+    .navbar__nav .navbar__button--mobile {
+        font-size: 1.1rem;
     }
 
 
