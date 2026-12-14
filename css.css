@@ -396,6 +396,55 @@ section {
 
 
 
+/* =========================================
+   BURGERMENU
+   ========================================= */
+
+/* Jeg skjuler burgermenuen på desktop,
+   da navigationen vises normalt her. */
+
+.navbar__toggle {
+    display: none;
+    background-color: var(--color-dark-brown);
+    border: 1px solid var(--color-muted-gold);
+    border-radius: 0.375rem;
+    width: 2.875rem;
+    height: 2.875rem;
+    padding: 0.625rem;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+
+    cursor: pointer;
+}
+
+/* Jeg laver de tre streger i dark brown-knappen
+   som lyse streger, så de er tydelige. */
+
+.navbar__toggle span {
+    display: block;
+    width: 1.25rem;
+    height: 2px;
+    background-color: var(--color-vanilla);
+    border-radius: 1rem;
+
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -887,86 +936,65 @@ section {
 
 
 
-
-
-
-
-
-
-
-
-
 /* =========================================
-   BOOKING – CTA SEKTION
+   ANMELDELSER
    ========================================= */
 
-/* Jeg bruger warm cream som baggrund og
-   en tynd muted gold-kant øverst og nederst. */
-
-.booking-cta {
+/* Jeg giver sektionen warm cream som baggrund */
+.reviews {
     background-color: var(--color-warm-cream);
-    border-top: 1px solid var(--color-muted-gold);
-    border-bottom: 1px solid var(--color-muted-gold);
-
-    padding: 3rem var(--page-margin);
+    padding: 5rem var(--page-margin);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
-/* Jeg begrænser indholdets bredde og centrerer
-   det, så sektionen får et harmonisk udtryk. */
-
-.booking-cta__container {
-    max-width: 90rem;
-    margin: 0 auto;
+/* OVERSKRIFT */
+.reviews__heading {
+    margin-bottom: 2rem;
 }
 
-
-/* =========================================
-   BOOKING – TEKST
-   ========================================= */
-
-/* Jeg bruger den dekorative skrifttype
-   til klinikkens navn over overskriften. */
-
-.booking-cta__subtitle {
-    margin-bottom: 1.25rem;
+/* Jeg bruger den dekorative skrifttype til den lille tekst */
+.reviews__subtitle {
+    font-family: var(--font-decorative);
+    color: var(--color-deep-antique-gold);
+    margin-bottom: 0.5rem;
 }
 
-/* Jeg giver overskriften luft til brødteksten. */
-
-.booking-cta h2 {
-    margin-bottom: 1.25rem;
+/* ANMELDELSESBILLEDE */
+.reviews__image {
+    display: block;
+    width: 100%;
+    max-width: 35rem;
 }
 
-/* Jeg begrænser tekstens bredde og centrerer den,
-   så den er behagelig at læse. */
-
-.booking-cta__description {
-    max-width: 75rem;
-    margin: 0 auto 1.5rem;
+.reviews__image img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
+/* KNAP */
+.reviews__button {
+    margin-top: 2.5rem;
+}
 
-/* =========================================
-   BOOKING – CTA KNAPPER
-   ========================================= */
-
-/* Jeg bruger flexbox til at placere knapperne
-   ved siden af hinanden med ensartet afstand. */
-
-.booking-cta__buttons {
-    display: flex;
-    justify-content: center;
+.reviews__button .button {
+    display: inline-flex;
     align-items: center;
-    gap: 3.25rem;
+    justify-content: center;
+    gap: 1.25rem;
 }
 
-/* Jeg giver begge knapper samme bredde,
-   så de fremstår ensartede. */
 
-.booking-cta__buttons .button {
-    min-width: 9.375rem;
-}
+
+
+
+
+
+
+
 
 
 
@@ -1139,6 +1167,99 @@ section {
 .faq__answer p {
     line-height: 1.7;
 }
+
+
+
+
+
+
+
+
+/* =========================================
+   BOOKING – CTA SEKTION
+   ========================================= */
+
+/* Jeg bruger warm cream som baggrund og
+   en tynd muted gold-kant øverst og nederst. */
+
+.booking-cta {
+    background-color: var(--color-warm-cream);
+    border-top: 1px solid var(--color-muted-gold);
+    border-bottom: 1px solid var(--color-muted-gold);
+
+    padding: 3rem var(--page-margin);
+    text-align: center;
+}
+
+/* Jeg begrænser indholdets bredde og centrerer
+   det, så sektionen får et harmonisk udtryk. */
+
+.booking-cta__container {
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   BOOKING – TEKST
+   ========================================= */
+
+/* Jeg bruger den dekorative skrifttype
+   til klinikkens navn over overskriften. */
+
+.booking-cta__subtitle {
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg giver overskriften luft til brødteksten. */
+
+.booking-cta h2 {
+    margin-bottom: 1.25rem;
+}
+
+/* Jeg begrænser tekstens bredde og centrerer den,
+   så den er behagelig at læse. */
+
+.booking-cta__description {
+    max-width: 75rem;
+    margin: 0 auto 1.5rem;
+}
+
+
+/* =========================================
+   BOOKING – CTA KNAPPER
+   ========================================= */
+
+/* Jeg bruger flexbox til at placere knapperne
+   ved siden af hinanden med ensartet afstand. */
+
+.booking-cta__buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3.25rem;
+}
+
+/* Jeg giver begge knapper samme bredde,
+   så de fremstår ensartede. */
+
+.booking-cta__buttons .button {
+    min-width: 9.375rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1720,6 +1841,80 @@ section {
     }
 
 
+
+
+    /* =========================================
+   MOBILNAVIGATION
+   ========================================= */
+
+    /* Jeg placerer elementerne i navbaren */
+    .navbar {
+        position: relative;
+        padding: 0.875rem 1.5rem;
+    }
+
+    /* Jeg viser burgermenuen på mobil */
+    .navbar__toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    /* Jeg skjuler navigationen, indtil
+       brugeren åbner burgermenuen. */
+
+    .navbar__nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+
+        margin: 0;
+        padding: 1rem 1.5rem;
+
+        background-color: var(--color-vanilla);
+        border-bottom: 1px solid var(--color-muted-gold);
+        z-index: 10;
+    }
+
+    /* Jeg viser navigationen, når menuen åbnes */
+    .navbar__nav.is-open {
+        display: flex;
+    }
+
+    /* Jeg giver hvert link luft */
+    .navbar__nav a {
+        width: 100%;
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--color-beige);
+    }
+
+    /* Jeg fjerner den sidste streg */
+    .navbar__nav a:last-child {
+        border-bottom: none;
+    }
+
+    /* Jeg tilpasser book-knappen til mobil */
+    .navbar__button {
+        display: none;
+    }
+
+
+    /* Jeg holder navbaren fast i toppen under scroll */
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+    }
+
+
+
+
     /* =====================================
        HERO-SEKTION
        ===================================== */
@@ -1971,47 +2166,38 @@ section {
 
 
 
+
+
     /* =========================================
-   BOOKING – CTA MOBIL index
+   MOBIL - TRUSTPILOT INDEX
    ========================================= */
 
-    /* Jeg reducerer sektionens afstande
-      og tilpasser indholdet til mobil. */
 
-    .booking-cta {
-        padding: 2.25rem 1.5rem;
+    .reviews {
+        padding: 4.375rem 1.5rem;
     }
 
-    /* Jeg reducerer afstanden mellem
-       undertitel og overskrift. */
-
-    .booking-cta__subtitle {
-        margin-bottom: 0.5rem;
+    .reviews__heading {
+        margin-bottom: 1.5rem;
     }
 
-    .booking-cta h2 {
-        margin-bottom: 0.75rem;
+    .reviews__image {
+        max-width: 25rem;
     }
 
-    /* Jeg giver brødteksten lidt luft
-       og sørger for, at den er centreret. */
-
-    .booking-cta__description {
-        margin-bottom: 1.25rem;
+    .reviews__button {
+        margin-top: 2rem;
+        width: 100%;
     }
 
-    /* Jeg placerer knapperne under hinanden
-       og giver dem samme bredde. */
-
-    .booking-cta__buttons {
-        flex-direction: column;
-        gap: 0.75rem;
+    .reviews__button .button {
+        width: 100%;
     }
 
-    .booking-cta__buttons .button {
-        width: 9.375rem;
-        min-width: 0;
-    }
+
+
+
+
 
 
 
@@ -2070,6 +2256,60 @@ section {
     .faq__answer {
         padding: 0 1.25rem 1.25rem;
     }
+
+
+
+
+    /* =========================================
+ BOOKING – CTA MOBIL index
+ ========================================= */
+
+    /* Jeg reducerer sektionens afstande
+      og tilpasser indholdet til mobil. */
+
+    .booking-cta {
+        padding: 2.25rem 1.5rem;
+    }
+
+    /* Jeg reducerer afstanden mellem
+       undertitel og overskrift. */
+
+    .booking-cta__subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .booking-cta h2 {
+        margin-bottom: 0.75rem;
+    }
+
+    /* Jeg giver brødteksten lidt luft
+       og sørger for, at den er centreret. */
+
+    .booking-cta__description {
+        margin-bottom: 1.25rem;
+    }
+
+    /* Jeg placerer knapperne under hinanden
+       og giver dem samme bredde. */
+
+    .booking-cta__buttons {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .booking-cta__buttons .button {
+        width: 9.375rem;
+        min-width: 0;
+    }
+
+
+
+
+
+
+
+
+
 
 
 

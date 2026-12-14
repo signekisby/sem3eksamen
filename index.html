@@ -19,7 +19,7 @@
 </head>
 
 
-
+<body>
 
 <!-- NAVIGATION -->
 <header class="navbar">
@@ -29,11 +29,23 @@
         <img src="faelles/logo.svg" alt="Derma Laserklinik">
     </a>
 
+    <!-- BURGERMENU -->
+    <button class="navbar__toggle"
+            aria-label="Åbn menu"
+            aria-expanded="false"
+            aria-controls="navbar-nav">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
     <!-- NAVIGATIONSLINKS -->
-    <nav class="navbar__nav">
+    <nav class="navbar__nav" id="navbar-nav">
         <a href="#om-klinikken">Om klinikken</a>
-        <a href="#behandlinger">Behandlinger</a>
-        <a href="#priser">Priser</a>
+        <a href="behandlinger.html">Behandlinger</a>
+        <a href="priser.html">Priser</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
 
@@ -380,39 +392,31 @@
 
 
 
-<!-- BOOKING – CTA SEKTION -->
-<section class="booking-cta">
+<!-- ANMELDELSER -->
+<section class="reviews">
 
-    <div class="booking-cta__container">
+    <div class="reviews__heading">
+        <p class="reviews__subtitle">Anmeldelser</p>
+        <h2>Det siger vores kunder</h2>
+    </div>
 
-        <!-- DEKORATIV UNDERTITEL -->
-        <p class="booking-cta__subtitle decorative-text">
-            Derma Laserklinik
-        </p>
+    <!-- Jeg viser forskellige PNG-billeder afhængigt af skærmstørrelsen -->
+    <picture class="reviews__image">
+        <source
+                media="(max-width: 48rem)"
+                srcset="mobil/trustpilotmobil.png">
 
-        <!-- OVERSKRIFT -->
-        <h2>Book en gratis og uforpligtende konsultation</h2>
+        <img
+                src="desktop/trustpilotdesktop.png"
+                alt="Trustpilot-score og anmeldelser fra klinikkens kunder">
+    </picture>
 
-        <!-- BESKRIVENDE TEKST -->
-        <p class="booking-cta__description">
-            Hvis du er usikker på, hvilken behandling der passer bedst
-            til dig, kan du booke en gratis konsultation. Her vil vi
-            sammen finde den løsning, der giver dig det bedste resultat.
-        </p>
-
-        <!-- CTA-KNAPPER -->
-        <div class="booking-cta__buttons">
-
-            <a href="#booking" class="button button--primary">
-                Book online
-            </a>
-
-            <a href="tel:+4542942053" class="button button--secondary">
-                Ring nu
-            </a>
-
-        </div>
-
+    <!-- Link til klinikkens Trustpilot-anmeldelser -->
+    <div class="reviews__button">
+        <a href="https://dk.trustpilot.com/review/dermalaserklinik.dk" class="button button--primary">
+            Se alle anmeldelser på Trustpilot
+            <span aria-hidden="true">→</span>
+        </a>
     </div>
 
 </section>
@@ -595,6 +599,63 @@
 
 
 
+
+
+<!-- BOOKING – CTA SEKTION -->
+<section class="booking-cta">
+
+    <div class="booking-cta__container">
+
+        <!-- DEKORATIV UNDERTITEL -->
+        <p class="booking-cta__subtitle decorative-text">
+            Derma Laserklinik
+        </p>
+
+        <!-- OVERSKRIFT -->
+        <h2>Book en gratis og uforpligtende konsultation</h2>
+
+        <!-- BESKRIVENDE TEKST -->
+        <p class="booking-cta__description">
+            Hvis du er usikker på, hvilken behandling der passer bedst
+            til dig, kan du booke en gratis konsultation. Her vil vi
+            sammen finde den løsning, der giver dig det bedste resultat.
+        </p>
+
+        <!-- CTA-KNAPPER -->
+        <div class="booking-cta__buttons">
+
+            <a href="#booking" class="button button--primary">
+                Book online
+            </a>
+
+            <a href="tel:+4542942053" class="button button--secondary">
+                Ring nu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- FOOTER -->
 <footer class="footer">
 
@@ -729,4 +790,7 @@
 
 
 
+<script src="js.js"></script>
+
+</body>
 </html>
