@@ -615,6 +615,22 @@ section {
 
 
 
+/* Jeg skjuler overskriften visuelt, men gør den tilgængelig for skærmlæsere */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+
+
 
 
 
@@ -2028,6 +2044,11 @@ section {
 
 .footer__legal a:hover {
     color: var(--color-antique-gold);
+}
+
+/* Jeg fjerner standard kursiv fra address-elementet */
+.footer__contact {
+    font-style: normal;
 }
 
 
