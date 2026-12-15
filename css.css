@@ -561,7 +561,9 @@ section {
 }
 
 
-/* Jeg skjuler overskriften visuelt, men gør den tilgængelig for skærmlæsere */
+
+/* Jeg skjuler overskriften visuelt, men gør den tilgængelig for skærmlæsere. */
+
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -569,7 +571,7 @@ section {
     padding: 0;
     margin: -1px;
     overflow: hidden;
-    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
 }
@@ -763,8 +765,11 @@ section {
     align-self: stretch;
 }
 
-.contact__form-wrapper h2 {
-    margin-bottom: 1rem;
+/* Jeg skaber mere luft mellem overskriften
+   og formularfelterne. */
+
+.contact__form-wrapper h3 {
+    margin-bottom: 1.75rem;
 }
 
 
